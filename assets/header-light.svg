@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 156" width="840" height="156" fill="none">
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    .sans { font-family: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.3; }
+    }
+    @keyframes draw {
+      from { stroke-dashoffset: 820; }
+      to { stroke-dashoffset: 0; }
+    }
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .dot { animation: pulse 2.4s ease-in-out infinite; }
+    .line { stroke-dasharray: 820; animation: draw 1.1s cubic-bezier(0.22, 1, 0.36, 1) forwards; }
+    .title { animation: fadeUp 0.7s ease-out both; }
+    .sub { animation: fadeUp 0.7s ease-out 0.15s both; }
+  </style>
+
+  <!-- outer hairline frame -->
+  <rect x="1" y="1" width="838" height="154" rx="4" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+
+  <!-- subtle registration corner ticks -->
+  <path d="M1 14 V1 H14" stroke="#cf2252" stroke-width="1.5"/>
+  <path d="M826 1 H839 V14" stroke="#cf2252" stroke-width="1.5"/>
+  <path d="M1 142 V155 H14" stroke="#afb8c1" stroke-width="1.5"/>
+  <path d="M826 155 H839 V142" stroke="#afb8c1" stroke-width="1.5"/>
+
+  <!-- top metadata bar -->
+  <text x="28" y="31" class="mono" font-size="11" letter-spacing="1.6" fill="#6e7781">FILE // RJ-2006</text>
+  <circle cx="722" cy="27" r="3.5" fill="#cf2252" class="dot"/>
+  <text x="733" y="31" class="mono" font-size="11" letter-spacing="1.4" fill="#57606a">ACTIVE</text>
+
+  <!-- top divider -->
+  <line x1="28" y1="45" x2="812" y2="45" stroke="#d0d7de" stroke-width="1" class="line"/>
+
+  <!-- main name -->
+  <text x="28" y="102" class="sans title" font-size="42" font-weight="700" letter-spacing="-1.2" fill="#1f2328">rahul joshi</text>
+  <text x="28" y="128" class="mono sub" font-size="12.5" letter-spacing="0.4" fill="#57606a">
+    go<tspan fill="#cf2252"> / </tspan>backend<tspan fill="#cf2252"> / </tspan>ctfs<tspan fill="#cf2252"> / </tspan>uttarakhand
+  </text>
+
+  <!-- right index block -->
+  <text x="812" y="83" text-anchor="end" class="mono sub" font-size="11" letter-spacing="1.1" fill="#6e7781">GBPIET &apos;28</text>
+  <text x="812" y="103" text-anchor="end" class="mono sub" font-size="11" letter-spacing="1.1" fill="#57606a">404_GBPIET</text>
+  <text x="812" y="123" text-anchor="end" class="mono sub" font-size="11" letter-spacing="1.1" fill="#cf2252">IIT-G RESEARCH</text>
+</svg>
